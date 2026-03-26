@@ -1,0 +1,3 @@
+﻿tmp/test_explanation.ts(1,19): error TS7016: Could not find a declaration file for module 'node-fetch'. 'C:/Users/shivakrishna/Downloads/Edufusion-master/Edufusion-master/node_modules/node-fetch/lib/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/node-fetch` if it exists or add a new declaration (.d.ts) file containing `declare module 'node-fetch';`
+tmp/test_prompt.ts(3,25): error TS2307: Cannot find module 'dotenv' or its corresponding type declarations.

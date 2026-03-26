@@ -1,0 +1,60 @@
+﻿[dotenv@17.3.1] injecting env (11) from .env.local -- tip: ΓÜÖ∩╕Å  suppress all logs with { quiet: true }
+Result: {
+  "questions": [
+       {
+           "question": "What is the primary function of an Operating System, similar to how a cricket team's captain oversees the overall strategy of the game?",
+           "options": [
+               "A) To manage hardware components",
+               "B) To manage computer hardware and software resources, and provide common services for computer programs",
+               "C) To manage software applications only",
+               "D) To manage network connections only"
+           ],
+           "correctAnswer": "B",
+           "explanation": "The primary function of an Operating System is to manage computer hardware and software resources, and provide common services for computer programs, much like how a cricket team's captain oversees the overall strategy and manages the team's resources to achieve victory."
+       },
+       {
+           "question": "Which of the following Operating System types is similar to a cricket team's batting order, where each player has a specific role and order?",
+           "options": [
+               "A) Monolithic kernel",
+               "B) Microkernel",
+               "C) Single-user",
+               "D) Multi-user, multi-tasking"
+           ],
+           "correctAnswer": "D",
+           "explanation": "A multi-user, multi-tasking Operating System is similar to a cricket team's batting order, where each player has a specific role and order, and the Operating System manages multiple users and tasks simultaneously, allocating resources and prioritizing tasks efficiently."
+       },
+       {
+           "question": "What is the term for the process of switching between different applications or tasks in an Operating System, similar to how a cricket bowler switches between different types of deliveries?",
+           "options": [
+               "A) Context switching",
+               "B) Mode switching",
+               "C) Process switching",
+               "D) Thread switching"
+           ],
+           "correctAnswer": "A",
+           "explanation": "Context switching refers to the process of switching between different applications or tasks in an Operating System, where the Operating System saves the current state of the task and restores the state of the new task, much like how a cricket bowler switches between different types of deliveries to keep the batsman guessing."
+       },
+       {
+           "question": "Which of the following Operating System components is responsible for managing memory, similar to how a cricket team's wicket-keeper manages the team's stumps?",
+           "options": [
+               "A) Device manager",
+               "B) File system",
+               "C) Memory management unit (MMU)",
+               "D) Network manager"
+           ],
+           "correctAnswer": "C",
+           "explanation": "The memory management unit (MMU) is responsible for managing memory in an Operating System, allocating memory to different tasks and ensuring that memory is used efficiently, much like how a cricket team's wicket-keeper manages the team's stumps, ensuring that the stumps are properly set and the ball is bowled accurately."
+       },
+       {
+           "question": "What is the term for the security mechanism that controls access to computer resources, similar to how a cricket team's fielding restrictions limit the placement of fielders on the field?",
+           "options": [
+               "A) Access control list (ACL)",
+               "B) Firewall",
+               "C) Intrusion detection system (IDS)",
+               "D) Virtual private network (VPN)"
+           ],
+           "correctAnswer": "A",
+           "explanation": "An access control list (ACL) is a security mechanism that controls access to computer resources, specifying which users or groups have permission to access certain resources, much like how a cricket team's fielding restrictions limit the placement of fielders on the field, with the goal of protecting the team's interests and preventing unauthorized access."
+       }
+   ]
+}

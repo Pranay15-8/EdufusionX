@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./EduFusion1-main"
+    ]
+}
